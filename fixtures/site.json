@@ -1,0 +1,42 @@
+{
+  "tray": {
+    "id": "T7",
+    "rows": 2,
+    "cols": 4,
+    "segments": [
+      "R1",
+      "R2"
+    ],
+    "lots": {
+      "R1": "V7",
+      "R2": "V8"
+    },
+    "marks": [
+      "NW",
+      "SE"
+    ]
+  },
+  "peers": {
+    "main": {
+      "group": 4
+    },
+    "single": {
+      "group": 1
+    },
+    "drop": {
+      "kind": "photoeye"
+    }
+  },
+  "orders": [
+    {
+      "lot": "V7",
+      "qty": 4,
+      "allow_split": true
+    },
+    {
+      "lot": "V8",
+      "qty": 4,
+      "allow_split": true
+    }
+  ]
+}

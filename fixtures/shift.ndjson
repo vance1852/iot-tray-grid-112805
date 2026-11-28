@@ -1,0 +1,17 @@
+{"cursor": 1, "event": "mount", "values": ["main", 1, "forward", "NW"]}
+{"cursor": 2, "event": "loaded", "values": ["main", 1, "V7"]}
+{"cursor": 3, "event": "accepted", "values": ["main", "P1", "R1"]}
+{"cursor": 4, "event": "pulse", "values": ["drop", 1, 10, 20, 31]}
+{"cursor": 5, "event": "offline", "values": ["main", 1]}
+{"cursor": 6, "event": "mount", "values": ["main", 2, "reverse", "SE"]}
+{"cursor": 7, "event": "loaded", "values": ["main", 2, "V8"]}
+{"cursor": 8, "event": "request", "values": ["single", "P2", "R1", 4]}
+{"cursor": 9, "event": "pulse", "values": ["drop", 1, 40]}
+{"cursor": 10, "event": "scan", "values": ["main", "R1", {"empty": [4], "ambiguous": [3]}]}
+{"cursor": 11, "event": "reconciled", "values": ["main", "P1", "terminal"]}
+{"cursor": 12, "event": "scan", "values": ["main", "R2", {"lot": "V8", "count": 4}]}
+{"cursor": 13, "event": "handoff", "values": ["nursery", "R2", "V8", 4]}
+{"cursor": 14, "event": "window", "values": ["main", 1, "R1", [9, 20, 30, 40]]}
+{"cursor": 15, "event": "window", "values": ["main", 2, "R1", [40, 30, 20, 9]]}
+{"cursor": 16, "event": "retry_confirm", "values": ["single", "R1", 4, "P2"]}
+{"cursor": 17, "event": "handoff_request", "values": ["nursery", "R1", 4]}
