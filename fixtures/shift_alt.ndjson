@@ -1,0 +1,13 @@
+{"cursor": 1, "event": "mount", "values": ["row-a", 1, "forward", "NW"]}
+{"cursor": 2, "event": "loaded", "values": ["row-a", 1, "L1"]}
+{"cursor": 3, "event": "window", "values": ["row-a", 1, "A", [5, 15, 25]]}
+{"cursor": 4, "event": "pulse", "values": ["drop", 1, 5, 15]}
+{"cursor": 5, "event": "scan", "values": ["row-a", "A", {"seeded": [{"col": 1, "lot": "L1", "count": 1}, {"col": 2, "lot": "L1", "count": 1}], "empty": [3]}]}
+{"cursor": 6, "event": "mount", "values": ["row-b", 2, "reverse", "SE"]}
+{"cursor": 7, "event": "loaded", "values": ["row-b", 2, "L2"]}
+{"cursor": 8, "event": "window", "values": ["row-b", 2, "B", [30, 20, 10]]}
+{"cursor": 9, "event": "scan", "values": ["row-b", "B", {"seeded": [{"col": 1, "lot": "L2", "count": 2}, {"col": 3, "lot": "L2", "count": 2}], "ambiguous": [2]}]}
+{"cursor": 10, "event": "scan", "values": ["row-b", "C", {"lot": "L3", "count": 3}]}
+{"cursor": 11, "event": "handoff", "values": ["nursery", "C", "L3", 3]}
+{"cursor": 12, "event": "handoff_request", "values": ["nursery", "B", 3]}
+{"cursor": 13, "event": "request", "values": ["single", "Q1", "A", 3]}

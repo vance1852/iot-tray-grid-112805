@@ -11,3 +11,5 @@ __pycache__/
 *.py[cod]
 .DS_Store
 sent.ndjson
+nursery_state.json
+*_state.json

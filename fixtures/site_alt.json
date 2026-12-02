@@ -1,0 +1,27 @@
+{
+  "tray": {
+    "id": "T9",
+    "rows": 3,
+    "cols": 3,
+    "marks": ["NW", "SE"],
+    "segments": [
+      {"id": "A", "lot": "L1", "rows": [1], "target_count": 1},
+      {"id": "B", "lot": "L2", "rows": [2], "target_count": 2},
+      {"id": "C", "lot": "L3", "rows": [3], "target_count": 1}
+    ],
+    "cells": [
+      {"row": 2, "col": 2, "isolatable": false}
+    ]
+  },
+  "peers": {
+    "row-a": {"group": 3},
+    "row-b": {"group": 3},
+    "single": {"group": 1},
+    "drop": {"kind": "photoeye"}
+  },
+  "orders": [
+    {"lot": "L1", "qty": 3, "allow_split": true},
+    {"lot": "L2", "qty": 6, "allow_split": false},
+    {"lot": "L3", "qty": 3, "allow_split": true}
+  ]
+}
